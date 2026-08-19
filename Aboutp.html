@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>my portfolio-home</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .tot {
+        display: flex;
+        margin-top: 15px;
+        justify-content: center;
+        gap: 15px;
+      }
+      body {
+        background: #040218;
+        color: white;
+        position: relative;
+        overflow-x: hidden;
+      }
+      .glow{
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(120px);
+        z-index: -1;
+      }
+      @keyframes float{
+        0%{
+          transform: translateY(0);
+
+        }
+        50%{
+          transform: translateY(-30px);
+        }
+        100%{
+          transform: translateY(0);
+        };
+      }
+      .glow1,.glow2{
+        animation: float 6s ease-in-out infinite;
+
+      }
+      .glow1{
+        width: 300px;
+        height: 300px;
+        background: #8a2be2;
+        top: 50px;
+        right: -100px;
+      }
+      .glow2{
+        width: 250px;
+        height: 250px;
+        background: #00bfff;
+        bottom: 50px;
+        left: -100px;
+      }
+      .fr {
+        font-size: 30px;
+        font-weight: bold;
+      }
+      header {
+        padding: 30px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .bb {
+        padding: 30px;
+        border: 1px solid gray;
+        border-radius: 10px;
+        text-align: center;
+        background: rgb(51, 50, 50);
+        width: 15%;
+      }
+      .skills {
+        width: 500px;
+        margin: auto;
+        color: white;
+      }
+      .skill {
+        margin-bottom: 25px;
+      }
+      .skill-name {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        font-size: 18px;
+      }
+      .bar {
+        width: 100%;
+        height: 12px;
+        background: #333;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .progress {
+        height: 100%;
+        border-radius: 20px;
+        background: linear-gradient(90deg, #8a2be2, #00ffff);
+        animation: fill 2s ease;
+      }
+      @keyframes fill {
+        from {
+          width: 0;
+        }
+      }
+      .html {
+        width: 95%;
+      }
+      .css {
+        width: 90%;
+      }
+      .js {
+        width: 80%;
+      }
+
+      #p {
+        margin-top: 30px;
+
+        border: 1px solid purple;
+        width: 70%;
+        margin: auto;
+      }
+      .beau {
+        margin-bottom: 40px;
+      }
+      .proo {
+        width: 70%;
+        padding: 40px;
+        background: linear-gradient(to right, purple, rgb(228, 63, 214));
+        margin-top: 10px;
+        margin: auto;
+        border-radius: 0px;
+      }
+
+      .LOGO {
+        font-size: 35px;
+        color: rgb(228, 63, 214);
+      }
+      span {
+        color: rgb(228, 63, 214);
+      }
+      .site a {
+        text-decoration: none;
+        color: white;
+      }
+      .site {
+        text-align: center;
+        width: 20%;
+        border-radius: 0px;
+        background: linear-gradient(to right, purple, rgb(228, 63, 214));
+        margin: auto;
+        margin-bottom: 15px;
+        padding: 10px;
+        transition: 0.3s;
+      }
+      .site:hover {
+        transform: translateY(5px);
+      }
+      li {
+        cursor: pointer;
+        color: white;
+        transition: 0.3s;
+      }
+      .vr a {
+        text-decoration: none;
+        color: white;
+      }
+      h2 {
+        color: #00ffff;
+        font-size: 40px;
+        font-style: italic;
+        margin-top: 20px;
+        margin-bottom: 15px;
+        text-align: center;
+      }
+      .vr {
+        margin-top: 10px;
+        text-align: center;
+        width: 10%;
+        margin: auto;
+        background: linear-gradient(to right, rgb(228, 63, 214), pink, purple);
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .fier {
+        margin-top: 00px;
+      }
+      .tote {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+      }
+      h1 {
+        font-size: 50px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        color: white;
+      }
+      .pro a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+      }
+      .pro {
+        background: linear-gradient(to right, rgb(228, 63, 214), pink, purple);
+        padding: 10px 35px;
+        cursor: pointer;
+        border-radius: 15px;
+        transition: 0.3s;
+      }
+      .pro:hover {
+        transform: translateY(3px);
+      }
+      #a {
+        text-align: center;
+        color: white;
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+      li:hover {
+        color: #00ffff;
+      }
+      .profile-box {
+        width: 350px;
+        height: 350px;
+        background: linear-gradient(45deg, #8a2be2, #00ffff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+        box-shadow: 0 0 40px #8a2be2;
+      }
+      .circle {
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 5px solid white;
+        box-shadow: 0 0 30px #00ffff;
+      }
+
+      .c {
+        left: 20px;
+        position: relative;
+      }
+      .circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      ul {
+        display: flex;
+
+        gap: 40px;
+        list-style: none;
+      }
+      ul a {
+        text-decoration: none;
+        color: white;
+      }
+      body{
+        posit
+      }
+    </style>
+  </head>
+  <body>
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <header>
+      <h2 class="LOGO">Portfolio</h2>
+      <nav>
+        <ul>
+          <li><a href="homepp.html">Home</a></li>
+          <li><a href="Aboutp.html">About</a></li>
+          <li><a href="projectsp.html">Projects</a></li>
+          <li><a href="contactp.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="pro"><a href="contactp.html">Hire Me</a></div>
+    </header>
+  </body>
+</html>
+<section>
+  <h1>
+    <span>Creative</span><br />
+    Developer
+  </h1>
+  <div class="proo"></div>
+  <p id="a">
+    crafting immersive digital experiences with cutting-edge<br />technology,stunning
+    visuals,and innovative design that brings<br />idesa to kife
+  </p>
+  <div class="vr"><a href="projectsp.html">View My Work</a></div>
+  <div class="tot">
+    <div class="bb">
+      <span class="fr">5+</span>
+      <p>projcts completed</p>
+    </div>
+    <div class="bb">
+      <span class="fr">100%</span>
+      <p>projcts completed</p>
+    </div>
+    <div class="bb">
+      <span class="fr">6+</span>
+      <p>month Experience</p>
+    </div>
+    <div class="bb">
+      <span class="fr">15+</span>
+      <p>Happy Clients</p>
+    </div>
+  </div>
+</section>
+<section>
+  <h1>About Me</h1>
+  <div class="tote">
+    <div class="profile-box">
+      <div class="circle">
+        <img src="imagep/IMG-20260702-WA0002.jpg" alt="" />
+      </div>
+    </div>
+    <div class="fier">
+      <h2>passionate web developer</h2>
+      <p class="b">
+        hello I'm rihem, a Front-End Developer with a passion for creating
+        beautiful<br />responsive and modern websites.I enjoy turing<br />ideas
+        into rea digital experiences using clean<br />and efficient code.<br />
+      </p>
+      <p>
+        I'm constantly learning new technologies and<br />improving my skills to
+        build fat,user frendly,<br />and visually appealing websites.
+      </p>
+      <h2>my journey</h2>
+      <p>
+        my journey started with html and css,then I<br />learnedJavaScript to
+        create interactive websites.<br />every project helps me improve my
+        creaivity and<br />probleme solving skillls
+      </p>
+      <p>
+        I BELIEVE that learningbnever stops,and Ialways<br />strive to become a
+        better developer every day.
+      </p>
+
+      <div class="beau">
+        <p class="b">I focus on:</p>
+        <p class="c">Moden Design</p>
+        <p class="c">Clean code</p>
+        <p class="c">Best user Experience</p>
+      </div>
+    </div>
+  </div>
+
+  <hr id="p" />
+  <div class="skills">
+    <h2>My Skills</h2>
+    <div class="skill">
+      <div class="skill-name">
+        <span>HTML</span>
+        <span>95%</span>
+      </div>
+      <div class="bar">
+        <div class="progress html"></div>
+      </div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">
+        <span>css</span>
+        <span>95%</span>
+      </div>
+      <div class="bar">
+        <div class="progress css"></div>
+      </div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">
+        <span>JavaScript</span>
+        <span>80%</span>
+      </div>
+      <div class="bar">
+        <div class="progress js"></div>
+      </div>
+    </div>
+  </div>
+  <div class="site"><a href="Projectsp.html">view my all project</a></div>
+</section>

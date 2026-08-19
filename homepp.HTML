@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="description" content="the better healthy style" />
+    <title>cabinet medical</title>
+    <style>
+      .image-box {
+        position: relative;
+        width: 500px;
+        height: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .glow-circle {
+        position: absolute;
+        width: 480px;
+        height: 480px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #00f5ff, #ff00c8);
+        filter: blur(35px);
+        animation: glow 4s ease-in-out infinite;
+      }
+      .image-box img {
+        position: relative;
+        width: 500px;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 50%;
+        z-index: 2;
+        border: 8px solid rgba(255, 255, 255, 0.15);
+      }
+      @keyframes glow {
+        0% {
+          transform: scale(1);
+          opacity: 0.8;
+        }
+        50% {
+          transform: scale(1.08);
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 0.8;
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #050505;
+        color: white;
+      }
+      header {
+        padding: 30px 8%;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-size: 35px;
+        color: #fff;
+      }
+      ul {
+        display: flex;
+
+        gap: 40px;
+        list-style: none;
+      }
+      ul a {
+        text-decoration: none;
+        color: white;
+      }
+      li {
+        cursor: pointer;
+        color: white;
+        transition: 0.3s;
+      }
+      li:hover {
+        color: #00ffff;
+      }
+      .hero {
+        height: 85vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        position: relative;
+        overflow: hidden;
+      }
+      .lines {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: repeating-linear-gradient(
+          120deg,
+          transparent 0px,
+          transparent 50px,
+          rgba(255, 255, 0.05) 52px
+        );
+      }
+      .content {
+        width: 45%;
+        z-index: 2;
+      }
+      .content h1 {
+        font-size: 60px;
+      }
+      .content span {
+        color: #00ffff;
+      }
+      .content p {
+        color: #aaa;
+        line-height: 1.7;
+        font-size: 18px;
+      }
+      .hy a {
+        color: black;
+        text-decoration: none;
+      }
+      .hy {
+        margin-top: 30px;
+        text-align: center;
+        padding: 15px;
+        border: non;
+        border-radius: 30px;
+        background: linear-gradient(45deg, #00ffff, #8a2be2);
+        color: white;
+        font-size: 17px;
+        width: 150px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2 class="LOGO">Rihem.</h2>
+        <ul>
+          <li><a href="homepp.html">Home</a></li>
+          <li><a href="Aboutp.html">About</a></li>
+          <li><a href="projectsp.html">Projects</a></li>
+          <li><a href="contactp.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="lines"></div>
+      <div class="content">
+        <h1>Hi,I'm <span>Rihem</span></h1>
+        <h2>Web Developer & Designer</h2>
+        <p>
+          I create modern and resposive website with beautiful designs and clean
+          code.
+        </p>
+        <div class="hy"><a href="Projectsp.html">View My Work</a></div>
+      </div>
+      <div class="image-box">
+        <div class="glow-circle"></div>
+        <img src="imagep/IMG-20260702-WA0002.jpg" alt="" />
+      </div>
+    </section>
+  </body>
+</html>

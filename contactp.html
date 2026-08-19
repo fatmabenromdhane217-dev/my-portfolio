@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>cabinet medical</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      header {
+        background: rgb(20, 4, 20);
+        height: 100vh;
+        color: white;
+      }
+      .pro {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        padding: 10px;
+        align-items: center;
+        transition: 0.3s;
+      }
+      h3 {
+        color: rgb(129, 13, 13);
+        font-size: 25px;
+      }
+      nav a:hover {
+        transform: scale(1);
+        font-size: 20px;
+        color: greenyellow;
+      }
+      textarea {
+        background: rgba(102, 2, 64, 0.486);
+        border: none;
+        border-radius: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+        margin: 15px;
+      }
+      .tot {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 150px;
+      }
+      ::placeholder {
+        color: white;
+      }
+      .fr {
+        left: 40px;
+        margin-top: 10px;
+        position: relative;
+      }
+      button {
+        padding: 10px;
+        background: rgba(102, 2, 64, 0.486);
+        border-radius: 10px;
+        width: 300px;
+        background: rgb(129, 13, 13);
+        cursor: pointer;
+        transition: 0.3s;
+        color: white;
+        border: none;
+        margin: auto;
+      }
+      button:hover {
+        transform: translateX(-3px);
+      }
+      form input {
+        padding: 10px;
+        background: rgba(102, 2, 64, 0.486);
+        border-radius: 10px;
+        color: white;
+        width: 300px;
+        border: none;
+        margin: auto;
+      }
+      form {
+        width: 400px;
+        position: relative;
+        bottom: 60px;
+        height: 430px;
+        border-radius: 10px;
+        background: rgba(53, 11, 54, 0.644);
+      }
+      h1 {
+        font-size: 70px;
+        margin: 15px;
+        margin: 15px;
+        font-weight: bold;
+        color: purple;
+      }
+      hr {
+        width: 200px;
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="pro">
+        <h3>NUVIN</h3>
+        <nav>
+          <a href="homepp.html">Home</a>
+          <a href="Aboutp.html">About</a>
+          <a href="Projectsp.html">Projects</a>
+
+          <a href="Contactp.html">Contact</a>
+        </nav>
+      </div>
+      <section class="tot">
+        <div class="book">
+          <h1>Let's Work <br />together</h1>
+          <hr />
+          <p>
+            we are here to answer any questions you may have<br />Reach out to
+            us anytime,and let's start building<br />something extraordinary
+            together. Contact us today.
+          </p>
+        </div>
+        <div>
+          <form action="https://formspree.io/f/mnpagyyg" method="post">
+            <div class="fr">
+              <label>Name</label><br /><input
+                type="text"
+                name="nom"
+                placeholder="votre nom"
+                required
+              />
+            </div>
+            <br />
+            <div class="fr">
+              <label>Email*</label><br /><input
+                type="email"
+                name="email"
+                placeholder="votre email"
+                required
+              />
+            </div>
+            <br />
+            <div class="fr">
+              <label>Project Type</label><br />
+              <input type="text" required name="projects" />
+            </div>
+            <br />
+            <div class="fr">
+              <label>Message</label><br />
+              <textarea
+                placeholder="send message"
+                cols="35"
+                name="message"
+                rows="6"
+              ></textarea>
+            </div>
+            <br />
+            <div class="fr">
+              <button>Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </header>
+  </body>
+</html>
