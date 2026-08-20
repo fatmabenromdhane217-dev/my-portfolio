@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>INSCRIPTION</title>
+    <style>
+      body {
+        background: linear-gradient(black, grey);
+        margin: 0;
+      }
+      .bd a {
+        text-decoration: none;
+        color: white;
+      }
+      .bd {
+        padding: 10px;
+        width: 10%;
+        background: blue;
+        cursor: pointer;
+        text-align: center;
+        top: 400px;
+      }
+      fieldset {
+        border: 1px solid black;
+        border-radius: 10px;
+      }
+      legend {
+        color: white;
+        font-size: 30px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        font-weight: bold;
+        text-align: center;
+      }
+      p {
+        text-align: center;
+        color: white;
+      }
+      form {
+        background: linear-gradient(rgb(36, 35, 35), black);
+        width: 500px;
+        margin: auto;
+        border: 1px solid grey;
+        border-radius: 10px;
+        box-shadow: 3px 0px 0px 5px grey;
+        box-shadow: 0px 10px 10px 0 rgb(44, 44, 155);
+        margin-top: 100px;
+        margin-bottom: 100px;
+      }
+      input {
+        background: black;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      ::placeholder {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .row {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+      }
+      label {
+        color: white;
+      }
+
+      button {
+        padding: 12px 30px;
+        text-align: center;
+        background: blue;
+        color: white;
+        border-radius: 10px;
+        position: absolute;
+        right: 500px;
+        transition: 0.3s;
+        font-size: 10px;
+        top: 365px;
+        right: 450px;
+      }
+      button:hover {
+        transform: translateY(5px);
+        font-size: 10px;
+      }
+      .res {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .res a {
+        text-decoration: none;
+        color: white;
+      }
+      #s {
+        border: 1px solid grey;
+        border-radius: 10px;
+        padding: 5px 20px;
+      }
+      .op {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bd"><a href="aboutgym.html">precedant</a></div>
+      <div>
+        <form>
+          <fieldset>
+            <legend>Log in</legend>
+            <p>
+              Log in our account and seamlessly continue managing your <br />
+              projects,ideas,and progress just
+            </p>
+            <div class="row">
+              <input
+                id="A"
+                type="text"
+                required
+                placeholder="entrer your email adress "
+              /><br />
+              <input
+                id="B"
+                type="password"
+                required
+                placeholder="entrer your passeword"
+              /><br />
+            </div>
+            <div class="to">
+              <button type="submit">Log in</button>
+              <br />
+              <div class="res">
+                <div id="s"><a href="facebook.com"> facebook</a></div>
+                <div id="s"><a href="goolgle.com"> Google</a></div>
+                <div id="s"><a href="Apple.com"> Apple</a></div>
+              </div>
+              <div class="op">
+                <p>Didn't have an account?</p>
+                <input type="radio" name="two" id="a" /><label>yes</label>
+                <input type="radio" name="two" id="b" /><label>no</label>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </header>
+  </body>
+</html>

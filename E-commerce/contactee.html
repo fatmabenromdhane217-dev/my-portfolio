@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>INSCRIPTION</title>
+    <style>
+      legend {
+        text-align: center;
+        color: black;
+        font-size: 32px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: bold;
+      }
+      body {
+        background: whitesmoke;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      form {
+        width: 600px;
+        top: 100px;
+        position: relative;
+        margin: auto;
+        background: white;
+
+        border-radius: 10px;
+        box-shadow: 4px 5px 6px rgb(51, 50, 50);
+        margin-top: 30px;
+      }
+      fieldset {
+        border: 2px solid white;
+        border-radius: 20px;
+      }
+      label {
+        color: black;
+        padding: 10px;
+        display: inline-block;
+        margin-bottom: 3px;
+        font-weight: bold;
+      }
+      input {
+        border: none;
+        border-bottom: 1px solid black;
+        padding: 10px;
+      }
+      .row {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+      }
+      p {
+        text-align: center;
+      }
+      .to {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .box {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+      }
+      .sub {
+        background: black;
+        padding: 12px 24px;
+        border-radius: 10px;
+        transition: 0.3s;
+        font-size: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+      }
+      .sub:hover {
+        transform: translateX(5px);
+        font-size: 15px;
+      }
+      .res {
+        background: red;
+        padding: 12px 24px;
+        border-radius: 10px;
+        transition: 0.3s;
+        font-size: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+      }
+
+      .res:hover {
+        transform: translateX(5);
+        font-size: 15px;
+      }
+      nav {
+        text-align: center;
+        padding: 10px;
+      }
+      nav a {
+        text-decoration: none;
+        color: black;
+        margin: 20px;
+        font-size: 30px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        transform: scale(0.7);
+        font-size: 35px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <nav>
+        <a href="probleme.html">shopping</a>
+        <a href="New arrivals.html">New arrivals</a>
+        <a href="contactee.html">contact</a>
+      </nav>
+    </div>
+    <header>
+      <form>
+        <fieldset>
+          <legend>inscription</legend>
+          <p>"Nous somme votre disposition pour les meilleurs moments"</p>
+          <div class="row">
+            <label for="A">Nom complet:</label
+            ><input
+              id="A"
+              type="text"
+              required
+              placeholder="entrer votre Nom"
+            /><br />
+          </div>
+          <div class="row">
+            <label for="B">email:</label
+            ><input
+              id="B"
+              type="email"
+              required
+              placeholder="exemple@gmail.com"
+            /><br />
+          </div>
+          <div class="row">
+            <label for="C">téléphone:</label
+            ><input
+              id="C"
+              type="tel"
+              required
+              placeholder="+216 ** *** ***"
+            /><br />
+          </div>
+          <div class="box">
+            <button class="sub" type="submit">réserver</button>
+            <button class="res" type="reset">annuler</button>
+          </div>
+        </fieldset>
+      </form>
+    </header>
+  </body>
+</html>
+<script>
+  let ch = document.getElementById("A").value;
+  ch = ch.UpperCase();
+  for (i = 0; i < ch.length(); i++) {
+    if (!(ch.charAt(i) >= "A" && ch.charAt(i) <= "Z")) {
+      alert("nom invalide!");
+      return false;
+    }
+  }
+</script>

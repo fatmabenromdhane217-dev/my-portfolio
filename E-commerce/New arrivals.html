@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>E-commerce</title>
+    <style>
+      body {
+        background: rgb(50, 130, 133);
+      }
+      h2 {
+        text-align: center;
+        text-shadow: 2px 1px 1px black;
+        font-size: 100px;
+        font-weight: bold;
+        color: rgb(77, 72, 72);
+      }
+      header {
+        height: 180vh;
+        width: 90%;
+        margin: auto;
+        margin-top: 80px;
+        background: white;
+        margin-bottom: 0;
+        display: flex;
+        gap: 0;
+      }
+      .blanc {
+        flex: 2.25;
+      }
+
+      .bleu {
+        background: linear-gradient(gray, black);
+        flex: 0.75;
+      }
+      img {
+        width: 80%;
+        height: 80%;
+        object-fit: cover;
+      }
+      nav p {
+        position: absolute;
+        left: 140px;
+        font-size: 20px;
+        font-family: "Times New Roman", Times, serif;
+      }
+      nav {
+        display: flex;
+        justify-content: end;
+
+        align-items: center;
+        gap: 30px;
+        margin-right: 20px;
+      }
+      nav a {
+        text-align: end;
+        text-decoration: none;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        color: black;
+        font-weight: bold;
+        font-size: 20px;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      h1 {
+        margin-top: 30px;
+        color: black;
+        font-size: 120px;
+        margin-right: 30px;
+        left: 60px;
+        position: relative;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+      }
+      .shop {
+        border: 1px solid grey;
+        background: linear-gradient(grey, white);
+        text-align: center;
+        padding: 15px;
+        width: 200px;
+        text-align: center;
+        color: black;
+        left: 65px;
+        margin-top: 50px;
+        position: relative;
+        font-size: 30px;
+        transition: 0.3s;
+      }
+      .shop:hover {
+        transform: translateY(-5px);
+        color: black;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      .shop a {
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      #a {
+        left: 150px;
+        position: absolute;
+        top: 400px;
+
+        font-size: 15px;
+      }
+      .box {
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+
+        margin-top: 50px;
+      }
+      .box h4 {
+        border: 1px solid grey;
+        padding: 15px 40px;
+        border-radius: 20px;
+        color: wheat;
+        background: linear-gradient(blue, black);
+        cursor: pointer;
+      }
+      .hero {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+      }
+      .card {
+        transition: 0.3s;
+      }
+      .card:hover {
+        transform: scale(1.05);
+      }
+      .card img {
+        transition: 0.3s;
+        object-fit: cover;
+      }
+      .card:hover img {
+        transform: rotate(-10deg) scale(1.1);
+      }
+      .card img:hover {
+        transform: scale(1.1);
+        box-shadow: 2px 2px 5px red;
+      }
+      .card button {
+        cursor: pointer;
+        opacity: 0;
+      }
+      .card:hover button {
+        opacity: 1;
+        width: 50%;
+        text-align: center;
+        margin: auto;
+        padding: 10px;
+        background: linear-gradient(rgb(22, 189, 22), white);
+      }
+
+      #b {
+        height: 350px;
+        width: 450px;
+        position: absolute;
+        left: 680px;
+        top: 400px;
+      }
+      #c {
+        height: 320px;
+        width: 338px;
+        position: absolute;
+        left: 1080px;
+        top: 80px;
+      }
+      #d {
+        height: 320px;
+        width: 336px;
+        position: absolute;
+        left: 1082px;
+        top: 800px;
+      }
+
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      main {
+        background: white;
+        width: 90%;
+        height: 300vh;
+        margin: auto;
+      }
+      .good {
+        height: 400px;
+      }
+
+      .tero {
+        display: flex;
+        margin-top: 30px;
+      }
+      .tero button {
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px;
+      }
+      .card p {
+        font-size: 20px;
+        text-align: center;
+      }
+      .card span {
+        color: rgb(14, 101, 231);
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .tero img {
+        width: 70%;
+        margin-left: 50px;
+        margin-bottom: 50px;
+        object-fit: cover;
+      }
+      .bero p {
+        text-align: center;
+        font-size: 50px;
+        color: black;
+        transition: 0.3s;
+      }
+      .bero p:hover {
+        transform: scale(1.05);
+        font-size: 25px;
+        color: rgb(27, 189, 27);
+      }
+      #k {
+        margin: 0;
+        position: relative;
+        padding: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-style: italic;
+      }
+      .new {
+        background: url(gg1/img57.jpeg);
+        width: 100%;
+        height: 140vh;
+      }
+
+      #e span {
+        font-size: 80px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        text-shadow: 2px 2px 5px rgb(31, 148, 163);
+        color: white;
+        font-weight: 20px;
+      }
+      #e {
+        font-size: 80px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        text-shadow: 2px 2px 5px rgb(31, 148, 163);
+        color: rgb(12, 85, 114);
+        font-weight: 20px;
+        margin-top: 60px;
+      }
+      #f {
+        font-size: 100px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        text-shadow: 2px 2px 5px rgb(31, 148, 163);
+        color: rgb(12, 85, 114);
+        font-weight: 20px;
+        margin-top: 30px;
+      }
+      #g {
+        font-size: 100px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        text-shadow: 2px 2px 5px rgb(31, 148, 163);
+        color: black;
+        font-weight: 20px;
+        margin-top: 30px;
+      }
+      #h {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        text-shadow: 1px 2px 1px rgb(31, 148, 163);
+        color: rgb(12, 85, 114);
+        font-weight: 20px;
+        border: 1px solid gray;
+        padding: 20px;
+        cursor: pointer;
+        width: 30%;
+        left: 900px;
+        text-decoration: none;
+        background: linear-gradient(gray, black);
+        transition: 0.3s;
+        position: relative;
+        top: 100px;
+      }
+      .fille {
+        background: white;
+        height: 300px;
+      }
+      #h:hover {
+        transform: translateX(-5px);
+        font-size: 10spx;
+        box-shadow: 2px 2px 3px rgb(9, 179, 231);
+      }
+      .new h2 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 50px;
+      }
+      button {
+        background-color: coral;
+        padding: 20px;
+        width: 20%;
+        color: white;
+        position: absolute;
+        right: 50px;
+        margin-top: 10px;
+        font-size: 22px;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+      button:active {
+        transform: scale(1.05);
+        font-size: 25px;
+        box-shadow: 2px 2px 5px rgb(9, 179, 231);
+      }
+
+      .glo div {
+        text-align: center;
+        width: 25%;
+        height: 100px;
+        background: #ccc;
+        border: 1px solid black;
+      }
+      .glo {
+        display: flex;
+        justify-content: center;
+        height: 400px;
+        gap: 50px;
+      }
+      .testimonial {
+        transition: 0.3s;
+        opacity: 0.5;
+        transition: 0.4s;
+        color: black;
+        font-style: italic;
+        height: 200px;
+        width: 200px;
+        border: none;
+      }
+      .testimonial:hover {
+        transform: scale(0.8);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="blanc">
+        <nav>
+          <a href="probleme.html">shopping</a>
+          <a href="New.html">New arrivals</a>
+          <a href="contactee.html">contact</a>
+          <p>Jonathan</p>
+        </nav>
+        <div class="proo">
+          <h1>Step InTo <br />Confort & Style</h1>
+          <p id="a">
+            Discover the latest in urban footwear free shipping on our orders
+          </p>
+          <div class="shop">
+            <a href="Shop 2.html"> Shop Now</a>
+          </div>
+        </div>
+        <div>
+          <div class="box">
+            <h4>1DD+Products</h4>
+            <h4>7D Guarantee</h4>
+            <h4>100% original</h4>
+          </div>
+          <div class="hero">
+            <div class="card">
+              <img src="gg1/img27.jpeg" alt="" />
+              <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+              <button>add</button>
+            </div>
+            <div class="card">
+              <img src="gg1/img61.jpeg" alt="" />
+              <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+              <button>add</button>
+            </div>
+            <div class="card">
+              <img src="gg1/img68.jpeg" alt="" />
+              <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+              <button>add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bleu"></div>
+    </header>
+    <main>
+      <section class="broo">
+        <h2>Popular Product</h2>
+        <div class="tero">
+          <div class="card">
+            <img src="gg1/img58.jpeg" alt="" />
+            <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+            <button>add</button>
+          </div>
+          <div class="card">
+            <img src="gg1/img17.jpeg" alt="" />
+            <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+            <button>add</button>
+          </div>
+          <div class="card">
+            <img src="gg1/img38.jpeg" alt="" />
+            <p>Blue Pink basket shoes<br /><span>1000,00$</span></p>
+            <button>add</button>
+          </div>
+        </div>
+        <div class="bien">
+          <h2>why choose us</h2>
+          <div class="bero">
+            <p>Free shopping</p>
+            <p>Secure Payement</p>
+            <p>Premium Quality</p>
+          </div>
+        </div>
+      </section>
+      <h2>New collection/Banner</h2>
+      <section class="new">
+        <p id="e">New <span>arrivals men shoes</span></p>
+        <p id="f">-EP TO-</p>
+        <h1>60% OFF</h1>
+        <p id="g">STYLE . PERFORMANCE</p>
+        <a href="get.html" id="h">GET YOUR CKIKS</a>
+      </section>
+      <section class="fille">
+        <h2 id="k">testimonials</h2>
+        <div class="glo">
+          <div class="testimonial">
+            <h3>Testimonial1</h3>
+            <p>&#9734;&#9734;&#9734;&#9734;&#9734;</p>
+            <p>
+              "Amazing quality and super confortable shoes.I wear them every
+              day!"<br />
+              -Sarah M
+            </p>
+          </div>
+          <div class="testimonial">
+            <h3>Testimonial2</h3>
+
+            <p>&#9734;&#9734;&#9734;&#9734;&#9734;</p>
+            <p>
+              "Fast delivery and the design is exactly as shown.Highly
+              recommended"<br />
+              -Jmel
+            </p>
+          </div>
+          <div class="testimonial">
+            <h3>Testimonial3</h3>
+            <p>&#9734;&#9734;&#9734;&#9734;&#9734;</p>
+            <p>
+              "Stylish,lightweight,and perfect for running.Ilove them!"<br />
+              -Jmel
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>Rstaurant 5 étoiles</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      p {
+        color: black;
+        text-shadow: 3px 3px 3px white;
+        margin-bottom: 50px;
+      }
+
+      header {
+        padding: 150px;
+        background: url(doss1/img42.jpeg);
+        background-position: center;
+        background-size: cover;
+
+        color: white;
+        text-align: center;
+      }
+      #c {
+        font-size: 70px;
+        margin-bottom: 10px;
+        color: white;
+        text-shadow: 2px 5px 3px darkblue;
+      }
+      button {
+        padding: 10px;
+        border-radius: 5px;
+        color: white;
+        background: red;
+        border: 1px solid red;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .ftm {
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+      }
+      button:hover {
+        transform: translateY(3px);
+      }
+      ::placeholder {
+        color: black;
+      }
+      input {
+        border-radius: 0px;
+        background: rgb(129, 120, 120);
+        border: 1px solid gray;
+        padding: 5px;
+      }
+      .rhm {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+      }
+      .d {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+      #m {
+        color: red;
+      }
+      #n {
+        margin-bottom: 10px;
+        text-shadow: 3px 3px 5px red;
+      }
+      #g {
+        background: red;
+        padding: 15px;
+        height: 50px;
+        width: 20%;
+      }
+      #kl {
+        background: red;
+        width: 20%;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        right: 300px;
+        top: 178vh;
+        position: absolute;
+        border-radius: 0px;
+      }
+      #frere {
+        padding: 5px;
+        border-radius: 0;
+        color: white;
+      }
+      img {
+        width: 200px;
+        height: 300px;
+        object-fit: cover;
+      }
+      section {
+        background: whitesmoke;
+      }
+      #g a {
+        text-decoration: none;
+        color: white;
+      }
+      #b a {
+        text-decoration: none;
+        color: white;
+      }
+      #p {
+        text-shadow: 3px 3px 5px darkblue;
+      }
+      .b1 {
+        margin-top: 80px;
+        margin-bottom: 60px;
+      }
+      #b {
+        width: 15%;
+        padding: 15px;
+        height: 50px;
+        background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));
+        border: 1px solid white;
+      }
+      #bien {
+        margin-top: 10px;
+      }
+      #k {
+        text-align: center;
+        padding: 15px;
+        font-size: 50px bold;
+        color: black;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        font-style: oblique;
+      }
+      #cc {
+        margin-bottom: 5px;
+      }
+
+      .yy {
+        padding: 10px;
+        height: 100px;
+        color: white;
+        box-shadow: 2px 2px 4px black;
+        width: 59%;
+        margin: auto;
+        color: black;
+        margin-bottom: 70px;
+      }
+      .pro {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 20px;
+      }
+      span {
+        font-size: 50px;
+      }
+      .out {
+        padding: 30px;
+        background: black;
+        color: white;
+        width: 250px;
+        box-shadow: 5px 5px 5px wheat;
+        text-align: center;
+      }
+      .mai {
+        background: wheat;
+        padding: 30px;
+        width: 250px;
+        box-shadow: 2px 1px 1px black;
+        text-align: center;
+      }
+      ul {
+        list-style: none;
+      }
+      .bbb {
+        display: flex;
+        justify-content: space-between;
+        cursor: pointer;
+      }
+      .ff:hover {
+        transform: translateY(-3px);
+      }
+      .ff {
+        background: blue;
+        border-radius: 0px;
+        padding: 10px;
+        top: 0px;
+        left: 20px;
+        position: absolute;
+        width: 10%;
+        transition: 0.3s;
+      }
+      .dd:hover {
+        transform: translateY(-3px);
+      }
+      .dd {
+        background: blue;
+        border-radius: 0px;
+        padding: 10px;
+        top: 0px;
+        right: 20px;
+        position: absolute;
+        width: 10%;
+        transition: 0.3s;
+      }
+      .dd a {
+        text-decoration: none;
+        color: white;
+      }
+      .ff a {
+        text-decoration: none;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bbb">
+        <div class="ff"><a href="homegym.html">precedant</a></div>
+        <div class="dd"><a href="classesgym.html">suivant</a></div>
+      </div>
+      <h1 id="c">Take your training to the next level</h1>
+      <p>
+        CrossFit is a movement over 5 million and over 14.000<br />loations
+        across the planet.
+      </p>
+      <div class="d">
+        <div id="g"><a href="aboutgym.html">ABOUT CROSSFIT GYM</a></div>
+        <div id="b"><a href="classesgym.html">FIND A GYM</a></div>
+      </div>
+    </header>
+    <section>
+      <h1 id="k">choose the membership</h1>
+      <div class="pro">
+        <div class="mai">
+          <h3>BASIC</h3>
+          <p><span>$12</span><br />Per Month</p>
+          <ul>
+            <li>Feature 1</li>
+            <li>Feature 2</li>
+            <li>Feature 3</li>
+            <li>Feature 4</li>
+          </ul>
+          <button type="submit">sign up</button>
+        </div>
+        <div class="out">
+          <h3>UNLIMATED</h3>
+          <p><span>$29</span><br />Per Month</p>
+
+          <ul>
+            <li>Feature 1</li>
+            <li>Feature 2</li>
+            <li>Feature 3</li>
+            <li>Feature 4</li>
+          </ul>
+          <button type="submit">sign up</button>
+        </div>
+        <div class="mai">
+          <h3>PRO</h3>
+          <p><span>$59</span><br />Per Month</p>
+          <ul>
+            <li>Feature 1</li>
+            <li>Feature 2</li>
+            <li>Feature 3</li>
+            <li>Feature 4</li>
+          </ul>
+          <button type="submit">sign up</button>
+        </div>
+      </div>
+      <div class="yy">
+        <h1 id="cc">Start Today</h1>
+        <p id="dd">Schedule afree intro with one of our coaches.</p>
+        <button id="kl" type="submit">GET STARTED NOW</button>
+      </div>
+      <div class="rhm">
+        <img src="doss1/img50.webp" alt="" />
+        <img
+          class="b1"
+          src="doss1/premium_photo-1663039954821-85f983368878.jpeg"
+          alt=""
+        />
+        <img src="doss1/istockphoto-2208288684-612x612.webp" alt="" />
+        <img
+          class="b1"
+          src="doss1/photo-1603479394440-01748b94637c.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="ftm">
+        <div class="bien">
+          <h2 id="n">SIGN UP FOR THE NEWSLETTER</h2>
+          <p>
+            Want to be the first to read our news?Subscribe to the<br />newsletter
+            to keep abreast of all evebts.
+          </p>
+          <div>
+            <input type="text" placeholder="Entrer a valid  email adress" />
+            <button id="frere" type="submit">ENVOYER</button>
+          </div>
+        </div>
+        <div>
+          <h1 id="p">Book your ourkout</h1>
+          <p>
+            Images from<span><a href="freepik">Freepik</a></span>
+          </p>
+          <p id="m">+1(234)0567-8910</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

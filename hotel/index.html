@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>strong</title>
+    <meta name="viewport" content="width=devise-width,initial-scale" />
+    <meta name="discription" content="the better healthy style" />
+    <title>Royal Sea Hotel</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .hero {
+        width: 100%;
+      }
+      .main-slider {
+        position: relative;
+        width: 100%;
+        height: 80vh;
+      }
+      .main-img {
+        width: 100%;
+        height: 100%;
+      }
+      .main-slider::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .overlay {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, 50%);
+        color: white;
+        text-align: center;
+        z-index: 2;
+      }
+      .overlay h1 {
+        font-size: 50px;
+      }
+      .overlay p {
+        margin: 10px 0;
+      }
+      .overlay button {
+        padding: 10px 20px;
+        border: none;
+        background: gold;
+        cursor: pointer;
+      }
+      .btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 30px;
+        background: rgba(255, 255, 255, 0.3);
+        border: none;
+        cursor: pointer;
+        z-index: 3;
+        padding: 1px;
+      }
+      .prev {
+        background: rgb(209, 155, 54);
+        border-radius: 30px;
+        width: 20%;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 60px;
+        padding: 30px;
+      }
+      .next {
+        background: rgb(209, 155, 54);
+        border-radius: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 60px;
+        width: 20%;
+        padding: 30px;
+      }
+      .thumbnails {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 20px;
+        background: black;
+      }
+      .thumb {
+        width: 100px;
+        height: 70px;
+        object-fit: cover;
+        cursor: pointer;
+        opacity: 0.6;
+        transition: 0.3s;
+      }
+      .thumb:hover {
+        opacity: 1;
+        transform: scale(1.05);
+      }
+      .thumb.active {
+        border: 2px solid gold;
+        opacity: 1;
+      }
+      h1 {
+        text-align: center;
+        font-size: 120px;
+        font-weight: 200px;
+        top: 200px;
+        background: linear-gradient(90deg, #ffd700, #ffffff, grey);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      h3 {
+        font-size: 60px;
+        color: beige;
+        font-weight: 40px;
+      }
+      .tot {
+        margin: auto;
+        width: 90%;
+      }
+
+      body {
+        background: black;
+      }
+
+      header {
+        border: 4px solid rgb(209, 155, 54);
+        opacity: 0.7;
+        background: url(img/istockphoto-2202877399-612x612.webp);
+        width: 100%;
+        height: 80vh;
+        background-position: center;
+        background-size: cover;
+        border-top-right-radius: 20px;
+        border-top-left-radius: 20px;
+      }
+      .tox {
+        position: relative;
+        margin-top: 100px;
+      }
+      .bo {
+        width: 25%;
+        padding: 15px;
+        border-radius: 20px;
+        text-align: center;
+        transition: 0.3s;
+        background: rgb(209, 155, 54);
+        margin-top: 10px;
+        position: absolute;
+        right: 400px;
+        border: 2px solid white;
+      }
+      .bo:hover {
+        transform: translateX(-5px);
+        padding: 20px;
+        border: 1px solid black;
+      }
+      .bo a {
+        color: black;
+        text-decoration: none;
+        font-size: 25px;
+      }
+      .ens {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+      }
+      .ens p {
+        font-size: 40px;
+        color: rgb(238, 178, 12);
+      }
+      .pour {
+        display: flex;
+        justify-content: center;
+      }
+      .best {
+        text-align: center;
+        color: #ffd700;
+        font-size: 40px;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 10%;
+        padding: 10px;
+      }
+      nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        text-decoration: underline;
+        color: orangered;
+      }
+      main {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        height: 100%;
+        margin-bottom: 30px;
+      }
+      .glo {
+        display: flex;
+        text-align: center;
+      }
+
+      #circleactive {
+        top: 500px;
+        margin: auto;
+        text-align: center;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background-image: url(img/imgss.jpeg);
+        border: 3px solid rgb(209, 155, 54);
+        background-size: cover;
+        opacity: 1;
+      }
+      #circle1 {
+        text-align: center;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background: url("photo-1542314831-068cd1dbfeeb.jpeg");
+        border: 3px solid rgb(209, 155, 54);
+        background-size: cover;
+        opacity: 0.6;
+        transition: 0.3s;
+
+        opacity: 0.6;
+      }
+      #circle1:hover {
+        border: 4px solid rgb(209, 155, 54);
+        opacity: 1;
+        transform: scale(1.05);
+      }
+
+      #circle2 {
+        text-align: center;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-image: url(img/img107.jpeg);
+        border: 1px solid rgb(209, 155, 54);
+        background-size: cover;
+        opacity: 0.6;
+        transition: 0.3s;
+      }
+      #circle2:hover {
+        border: 5px solid rgb(209, 155, 54);
+        opacity: 1;
+        transform: scale(1.05);
+      }
+      #circle3 {
+        text-align: center;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: url(img/photo-1551882547-ff40c63fe5fa.jpeg);
+        border: 1px solid rgb(209, 155, 54);
+        background-size: cover;
+        opacity: 0.6;
+        transition: 0.3s;
+        border: 2px solid gold;
+        opacity: 0.6;
+      }
+      #circle3:hover {
+        border: 5px solid rgb(209, 155, 54);
+        opacity: 1;
+        transform: scale(1.05);
+      }
+
+      .cir {
+        margin: auto;
+        position: absolute;
+        top: 500px;
+        right: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+      .hero {
+        border: 4px solid rgb(209, 155, 54);
+        border-radius: 20px;
+      }
+      #cir h3 {
+        color: black;
+        margin: auto;
+      }
+      .ens {
+        position: relative;
+        top: 10px;
+      }
+      #ab {
+        border-radius: 20px;
+      }
+      .box p {
+        text-align: center;
+        font-size: 50px;
+        font-weight: 200px;
+        top: 200px;
+        background: linear-gradient(
+          90deg,
+          rgb(223, 82, 17),
+          #ffffff,
+          rgb(223, 82, 17)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      #cir button {
+        top: 50px;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        border: 2px solid rgb(209, 155, 54);
+        font-size: 40px;
+        background: transparent;
+        color: white;
+        opacity: 0.6;
+        transition: 0.3;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      #cir button:hover {
+        transform: scale(1.05);
+        font-size: 30px;
+        opacity: 1;
+      }
+      #cir1 {
+        top: 500px;
+        margin: auto;
+        text-align: center;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background: transparent;
+        border: 5px solid white;
+        background-size: cover;
+        opacity: 1;
+        transition: 0.3s;
+      }
+      #cir1:hover {
+        transform: scale(1.2);
+      }
+
+      #cir3 {
+        top: 500px;
+        margin: auto;
+        text-align: center;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background: transparent;
+        border: 5px solid white;
+        background-size: cover;
+        opacity: 1;
+        transition: 0.3s;
+      }
+      #cir3:hover {
+        transform: scale(1.2);
+      }
+      .nous {
+        display: flex;
+        margin-top: 200px;
+        width: 100%;
+
+        gap: 50px;
+      }
+      .elle {
+        flex: 1;
+      }
+      .elle p {
+        color: white;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 20px;
+      }
+      .elle p span {
+        color: #e2c41c;
+      }
+      .il {
+        flex: 1;
+      }
+      .il img {
+        width: 100%;
+        height: 100%;
+      }
+
+      h3 {
+        font-size: 50px;
+      }
+      h3 span {
+        font-size: 50px;
+        color: #e2c41c;
+      }
+      .room {
+        width: 100%;
+        gap: 20px;
+        display: flex;
+      }
+      .one img {
+        border: 2px solid rgb(209, 155, 54);
+        width: 100%;
+        height: 100%;
+        flex: 1;
+        border-radius: 20px;
+      }
+      .one p {
+        color: #ffd700;
+        font-size: 30px;
+        background: white;
+        text-align: center;
+        border-radius: 20px;
+        position: relative;
+        bottom: 330px;
+      }
+      .cadre {
+        position: relative;
+        top: 50px;
+        width: 35%;
+        height: 10%;
+      }
+      h4 {
+        color: orange;
+        font-size: 60px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+      }
+      .service {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .card {
+        background: white;
+        text-align: center;
+        border-radius: 10px;
+        padding: 15px;
+        transition: 0.3s;
+        border-radius: 20px;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      footer {
+        width: 100%;
+        padding: 40px;
+        background: linear-gradient(black, white);
+        border-radius: 20px;
+        border: 2px solid rgb(238, 178, 12);
+      }
+      #tox {
+        background: goldenrod;
+        width: 200px;
+        padding: 20px;
+        border-radius: 20px;
+        position: relative;
+        left: 450px;
+        transition: 0.3s;
+        text-align: center;
+      }
+      #tox a {
+        text-decoration: none;
+        color: purple;
+      }
+      #tox:hover {
+        transform: translateX(-5px);
+        background-color: wheat;
+      }
+      #contact {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+      #con {
+        background-color: rgb(238, 178, 12);
+        border: 2px solid rgb(238, 178, 12);
+        border-radius: 20px;
+        text-align: center;
+        padding: 20px;
+        font-size: 20px;
+        margin-top: 50px;
+        transition: 0.3s;
+      }
+      #con:hover {
+        transform: translate3d(2px, 2px, 2px);
+        border: 1px solid black;
+      }
+      #con a {
+        text-decoration: none;
+        color: black;
+      }
+      #con span {
+        font-weight: 20px;
+        color: white;
+      }
+      .new {
+        color: grey;
+        font-size: 30px;
+        font-weight: 20px;
+        padding: 10px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Royal Sea hotel</h1>
+    <div class="tot">
+      <nav>
+        <a href="Hotel sea.html">HOME</a>
+        <a href="service.html">OUR SERVICES </a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="Blog.html">BLOG</a>
+        <a href="contacthotl.html">CONTACT US </a>
+      </nav>
+      <header>
+        <div class="tox">
+          <div class="ens">
+            <p class="best">Best PRICES GUARANTEED</p>
+            <div class="pour">
+              <div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+              <p class="best">128k+Reviews</p>
+            </div>
+          </div>
+          <div class="bo">
+            <a href="book.html">Book Now/ reserver</a>
+          </div>
+        </div>
+        <div class="cir">
+          <button onclick="afficher()" id="cir1"><h3><</h3></button>
+          <button onclick="afficher2()" id="circleactive"><h3>1</h3></button>
+          <button onclick="afficher2()" id="circle1">
+            <h3>02</h3>
+          </button>
+          <button onclick="afficher2()" id="circle2"><h3>03</h3></button>
+          <button onclick="afficher2()" id="circle3"><h3>04</h3></button>
+          <button onclick="afficher()" id="cir3"><h3>></h3></button>
+        </div>
+      </header>
+
+      <main>
+        <div>
+          <h1>Luxury hotel</h1>
+          <div class="box">
+            <p>Experience confort and elagance</p>
+          </div>
+        </div>
+
+        <div class="hero">
+          <div class="main-slider">
+            <img
+              id="ab"
+              src="img/photo-1596436889106-be35e843f974.jpeg"
+              class="main-img"
+            />
+
+            <div class="thumbnails">
+              <button class="prev"><</button>
+              <img
+                src="img/photo-1551882547-ff40c63fe5fa.jpeg"
+                class="thumb active"
+              />
+              <img
+                src="img/photo-1445019980597-93fa8acb246c.jpeg"
+                class="thumb"
+              />
+              <img
+                src="img/photo-1621293954908-907159247fc8.jpeg"
+                class="thumb"
+              />
+              <img src="img/img98.jpeg" class="thumb" />
+              <img
+                src="img/photo-1611892440504-42a792e24d32.jpeg"
+                class="thumb"
+              />
+              <button class="next">></button>
+            </div>
+          </div>
+        </div>
+        <div class="nous">
+          <div class="elle">
+            <h3>
+              WHERE CONFORT MEETS<br />ELEGANCE
+              <span>PREMIUM <br />HOSPITALITY EXPERIENCE</span>
+            </h3>
+            <p>
+              Hello to our Hotel<br />Our hotel is the perfect place for
+              <span
+                >relaxation ,<br />comfort,and unfogettable experiences.</span
+              >We<br />offer elegant rooms ,excellent
+              <span> custemer service,and modern facilities</span> to make every
+              stay enjoyable
+            </p>
+          </div>
+          <div class="il"><img src="img/imgu.jpeg" alt="" /></div>
+        </div>
+        <h1>Our rooms</h1>
+        <h4>Luxury Room</h4>
+        <div class="room">
+          <div class="one">
+            <img src="img/photo-1611892440504-42a792e24d32.jpeg" alt="" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/imgu.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/photo-1621293954908-907159247fc8.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+        </div>
+        <h4>Deluxe Room</h4>
+        <div class="room">
+          <div class="one">
+            <img src="img/photo-1611892440504-42a792e24d32.jpeg" alt="" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/imgu.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/photo-1621293954908-907159247fc8.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+        </div>
+        <h4>Family suite</h4>
+        <div class="room">
+          <div class="one">
+            <img src="img/photo-1611892440504-42a792e24d32.jpeg" alt="" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/imgu.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/photo-1621293954908-907159247fc8.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+        </div>
+        <h4>Presidential suite</h4>
+        <div class="room">
+          <div class="one">
+            <img src="img/photo-1611892440504-42a792e24d32.jpeg" alt="" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/imgu.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+          <div class="one">
+            <img src="img/photo-1621293954908-907159247fc8.jpeg" />
+            <div class="cadre"><p>&#9733;&#9733;&#9733;&#9733;</p></div>
+          </div>
+        </div>
+
+        <h1>Our services</h1>
+        <div class="service">
+          <div class="card">
+            <i class="android_wifi_3_bar"></i>
+            <p>Free Wi-Fi</p>
+          </div>
+          <div class="card">Swimming Pool</div>
+          <div class="card">Restaurant</div>
+          <div class="card">Parcking</div>
+          <div class="card">Spa & Wellness</div>
+          <div class="card">Salle de sport</div>
+          <div class="card">Services de sécurité</div>
+          <div class="card">Servicesde transport</div>
+          <div class="card">Conciergerie</div>
+        </div>
+      </main>
+
+      <footer>
+        <div id="tox"><a href="contacthotl.html">Contact us</a></div>
+        <div id="contact">
+          <div id="con">
+            <p>phone number:<span>+216 55 245 897 /+216 28 597 436</span></p>
+          </div>
+          <div id="con">
+            <p>E-mail:<span>Hotelsia2020@.gmail</span></p>
+          </div>
+          <div id="con">
+            <p>adresse:<span>mounastir route sahloul2.5km</span></p>
+          </div>
+        </div>
+        <div class="new">
+          <p><span>HOTEL SIA:</span>all rights are reserved &copy;</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
+<script></script>
